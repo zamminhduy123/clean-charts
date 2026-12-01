@@ -1,0 +1,7 @@
+title: clean-charts
+description: Agent Skill for Claude Code, Codex, Cursor and Gemini CLI that draws clean, Google-style benchmark charts (bar, pass@k, scatter, pie, radar, slides) with Python + matplotlib.
+url: https://zamminhduy123.github.io
+baseurl: /clean-charts
+theme: jekyll-theme-primer
+plugins: [jekyll-seo-tag, jekyll-sitemap]
+image: /assets/social-preview.png
